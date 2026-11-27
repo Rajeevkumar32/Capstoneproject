@@ -1,0 +1,11 @@
+Category,Department,Amount,Date,District
+Road,Public Works,150000,2024-01-15,Bangalore
+Water,Water Board,80000,2024-01-20,Mysore
+Electricity,Power Corp,120000,2024-02-05,Bangalore
+Road,Public Works,200000,2024-02-10,Mangalore
+Health,Health Dept,90000,2024-03-01,Bangalore
+Water,Water Board,60000,2024-03-15,Mysore
+Education,Education Dept,75000,2024-04-10,Bangalore
+Road,Public Works,180000,2024-04-20,Mangalore
+Health,Health Dept,95000,2024-05-05,Bangalore
+Water,Water Board,70000,2024-05-25,Mysore
